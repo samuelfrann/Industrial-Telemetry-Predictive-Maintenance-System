@@ -1,0 +1,39 @@
+# --- Environment ---
+venv/
+.env
+
+# --- Python Caches & Modular Build ---
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.installed.cfg
+.eggs/
+
+# --- Data & Artifacts ---
+data/*.xlsx
+data/*.csv
+data/*.txt
+artifacts/
+*.pkl
+*.joblib
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Logs & System ---
+*.log
+.DS_Store
+Thumbs.db
+
+# --- IDEs ---
+.vscode/
+.idea/
+
+# Elastic Beanstalk Files
+.elasticbeanstalk/*
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml

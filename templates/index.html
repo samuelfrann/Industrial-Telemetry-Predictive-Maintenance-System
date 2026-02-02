@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='Industrial PM Flaticon.png') }}">
+    <title>Industrial AI | Home</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #2c3e50 0%, #000000 100%); color: white; margin: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .hero-section { text-align: center; max-width: 800px; padding: 40px; background: rgba(255, 255, 255, 0.05); border-radius: 20px; backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        h1 { font-size: 3em; margin-bottom: 10px; color: #4facfe; }
+        p { font-size: 1.2em; color: #bdc3c7; line-height: 1.6; }
+        .stats-container { display: flex; justify-content: space-around; margin: 30px 0; border-top: 1px solid #444; border-bottom: 1px solid #444; padding: 20px 0; }
+        .stat-item { text-align: center; }
+        .stat-value { display: block; font-size: 1.5em; font-weight: bold; color: #00f2fe; }
+        .stat-label { font-size: 0.8em; text-transform: uppercase; color: #7f8c8d; }
+        .btn-start { display: inline-block; background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%); color: #000; padding: 18px 40px; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 1.1em; transition: 0.3s; box-shadow: 0 4px 15px rgba(0, 242, 254, 0.3); }
+        .btn-start:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0, 242, 254, 0.5); }
+    </style>
+</head>
+<body>
+<div class="hero-section">
+    <h1>Predictive Maintenance AI</h1>
+    <p>
+    Our <strong>AI-Powered Maintenance System</strong> is a predictive maintainance tool that detects anomalies in pumps, turbines and compressors, 
+    predicting breakdowns before they happen and reducing operation downtime.
+</p>
+    <div class="stats-container">
+        <div class="stat-item">
+            <span class="stat-value">95%+</span>
+            <span class="stat-label">Accuracy</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-value">&lt; 1s</span>
+            <span class="stat-label">Inference Latency</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-value">Multi-Equipment</span>
+            <span class="stat-label">Support</span>
+        </div>
+    </div>
+
+    <p>Ready to analyze your equipment's health?</p>
+    <br>
+    <a href="{{ url_for('predict_datapoint') }}" class="btn-start">🚀 Launch Diagnostic Tool</a>
+</div>
+
+</body>
+</html>
