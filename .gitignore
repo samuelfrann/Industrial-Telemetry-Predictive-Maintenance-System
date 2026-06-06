@@ -12,18 +12,6 @@ dist/
 .installed.cfg
 .eggs/
 
-# --- Data & Artifacts ---
-data/*.xlsx
-data/*.csv
-data/*.txt
-artifacts/
-*.pkl
-*.joblib
-
-# --- Notebooks ---
-.ipynb_checkpoints/
-*/.ipynb_checkpoints/*
-
 # --- Logs & System ---
 *.log
 .DS_Store
